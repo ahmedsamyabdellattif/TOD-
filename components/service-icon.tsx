@@ -25,5 +25,5 @@ const paths: Record<string, string> = {
   "3-9": "M4 6h16M4 12h16M4 18h16M8 3v6m8 0v6m-6 0v6",
 };
 export function ServiceIcon({ id }: { id: string }) {
-  return <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.15" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d={paths[id] || paths['3-9']} /></svg>;
+  return <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.15" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false"><path d={paths[({"oea-01":"1-1","oea-02":"1-3","oea-03":"1-2","oea-04":"1-5","oea-05":"1-6","oea-06":"1-7","oea-07":"3-1","eld-01":"2-4","eld-02":"2-1","eld-03":"2-3","eld-04":"2-2","eld-05":"2-1","eld-06":"2-8","eld-07":"2-6","eld-08":"2-5","eld-09":"3-1","lex-01":"2-8","lex-02":"2-1","lex-03":"3-3","lex-05":"2-4","lex-06":"3-2"} as Record<string,string>)[id] || id] || paths['3-9']} /></svg>;
 }

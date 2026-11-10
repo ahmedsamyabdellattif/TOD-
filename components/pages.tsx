@@ -160,7 +160,7 @@ export function About({ locale: l, purposeFirst = false }: { locale: Locale; pur
         eyebrow={tx(l, "ABOUT TOD", "عن TOD")}
         description={t(about[0].paragraphs[0], l)}
       />
-      {purposeFirst && <div className="purpose-preview-crop"><PurposeMap locale={l} /></div>}
+      <div className="purpose-preview-crop"><PurposeMap locale={l} /></div>
       <section className="section">
         <div className="container two-col image-copy-row">
           <ImageSlot page="about" locale={l} />
@@ -179,13 +179,12 @@ export function About({ locale: l, purposeFirst = false }: { locale: Locale; pur
           <p className="measure">{t(about[2].paragraphs[1], l)}</p>
         </div>
       </section>
-      {!purposeFirst && <PurposeMap locale={l} />}
       <section className="section"><div className="container"><PracticeCycle locale={l} /></div></section>
       <section className="section values-section">
         <div className="container">
           <div className="center-heading">
             <span className="eyebrow">CIRCLES / TOD VALUES</span>
-            <h2>{tx(l, "Let curiosity lead", "دع الفضول يقودك")}</h2>
+            <h2>{tx(l, "Our Values", "قيمنا")}</h2>
             <p>
               {tx(
                 l,
@@ -433,22 +432,11 @@ export function AssociatesPage({ locale: l }: { locale: Locale }) {
   );
 }
 export function LibraryPage({ locale: l }: { locale: Locale }) {
-  return (
-    <>
-      <PageHead
-        locale={l}
-        title={tx(l, "The Development Library", "مكتبة التطوير")}
-        description={t(intro.library, l)}
-      />
-      <section className="section">
-        <div className="container">
-          <Library locale={l} articles={articles} />
-          <ImageSlot page="library" locale={l} />
-        </div>
-      </section>
-      <Closing locale={l} />
-    </>
-  );
+ return <>
+  <PageHead locale={l} title={tx(l,"Learn with TOD","تعلّم مع TOD")} description={tx(l,"Articles, case studies and recommended reading on leadership, organizations and human systems.","مقالات ودراسات حالة وقراءات مقترحة حول القيادة والمؤسسات والأنظمة الإنسانية.")} />
+  <section className="section"><div className="container" style={{textAlign:"center",paddingBlock:"48px"}}><p role="status">{tx(l,"New publications coming soon.","منشورات جديدة قريبًا.")}</p></div></section>
+  <Closing locale={l}/>
+ </>;
 }
 export function ContactPage({ locale: l }: { locale: Locale }) {
   const enabled =

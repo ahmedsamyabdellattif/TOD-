@@ -50,7 +50,7 @@ export default async function Layout({
             >
               {[
                 "", "about", "approach",
-                "associates", "services", "who-we-work-with",
+                "associates", "services",
                 "library", "contact", "legal",
               ].map((p) => (
                 <Link key={p} href={pathFor(locale, p)}>

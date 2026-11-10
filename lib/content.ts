@@ -76,10 +76,10 @@ export const pageNames: Record<string, Text> = {
   "": text("Home", "الرئيسية"),
   about: text("About TOD", "عن TOD"),
   approach: text("Our Approach", "منهجنا"),
-  associates: text("Associates", "خبراؤنا"),
+  associates: text("Our Team", "فريقنا"),
   services: text("Services", "الخدمات"),
   "who-we-work-with": text("Who We Work With", "مع من نعمل"),
-  library: text("The Development Library", "مكتبة التطوير"),
+  library: text("Learn with TOD", "تعلّم مع TOD"),
   contact: text("Contact", "تواصل معنا"),
   privacy: text("Privacy Policy", "سياسة الخصوصية"),
   terms: text("Terms of Use", "شروط الاستخدام"),
@@ -113,8 +113,8 @@ export const intro = {
     "تعمل TOD عبر شبكة من المستشارين والكوتشز والمرشدين والمتخصصين الذين يجمعهم منظور الأنظمة الإنسانية. ويجمع كل تعاون الأشخاص الأنسب للنظام المعني.",
   ),
   library: text(
-    "The Development Library is TOD's home for articles, reflections and practical perspectives on organizations, leadership and human systems. Every engagement is an opportunity to observe, practice, learn and reflect. The Library is where that learning is shared.",
-    "مكتبة التطوير هي مساحة TOD للمقالات والتأملات والرؤى العملية حول المؤسسات والقيادة والأنظمة الإنسانية. كل تعاون فرصة للملاحظة والممارسة والتعلم والتأمل، وفي المكتبة نشارك ما نتعلمه.",
+    "Learn with TOD is TOD's home for articles, reflections and practical perspectives on organizations, leadership and human systems. Every engagement is an opportunity to observe, practice, learn and reflect. The Library is where that learning is shared.",
+    "تعلّم مع TOD هي مساحة TOD للمقالات والتأملات والرؤى العملية حول المؤسسات والقيادة والأنظمة الإنسانية. كل تعاون فرصة للملاحظة والممارسة والتعلم والتأمل، وفي المكتبة نشارك ما نتعلمه.",
   ),
   contact: text(
     "Every engagement begins with understanding. Tell us a little about your organization and what you are working with, and we will arrange a first conversation.",
@@ -183,14 +183,14 @@ export const metadataCopy: Record<string, { title: Text; description: Text }> =
       ),
     },
     associates: {
-      title: text("Leadership and Associates | TOD", "قيادتنا وخبراؤنا | TOD"),
+      title: text("Our Team | TOD", "فريقنا | TOD"),
       description: text(
         "Meet the leaders and specialist practitioners behind TOD’s work in leadership, organizations and human systems.",
         "تعرّف على قيادات TOD وخبرائها المتخصصين في القيادة والتطوير المؤسسي والأنظمة الإنسانية.",
       ),
     },
     library: {
-      title: text("The Development Library | TOD", "مكتبة التطوير | TOD"),
+      title: text("Learn with TOD | TOD", "تعلّم مع TOD | TOD"),
       description: text(
         "Articles and perspectives on leadership, organizations and human systems in Saudi Arabia and the region.",
         "مقالات ورؤى حول القيادة والمؤسسات والأنظمة الإنسانية في السعودية والمنطقة.",

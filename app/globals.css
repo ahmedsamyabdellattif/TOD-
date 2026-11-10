@@ -2284,3 +2284,37 @@ html[lang=ar] .site-header .header-links nav>a{font-size:15px;font-weight:700}
     line-height: 1.8;
   }
 }
+
+/* Home logos only: keep existing slot sizes and appearance, enable free dragging. */
+.marquee.home-free-marquee {
+  overflow-x:auto; overflow-y:hidden; scroll-behavior:auto;
+  scrollbar-width:none; cursor:grab; touch-action:pan-x pan-y;
+  user-select:none; overscroll-behavior-x:contain;
+}
+.marquee.home-free-marquee::-webkit-scrollbar { display:none; }
+.marquee.home-free-marquee:active { cursor:grabbing; }
+.home-free-marquee .marquee-track { animation:none; transform:none; width:max-content; }
+.home-free-marquee .client-set { width:auto; flex-wrap:nowrap; justify-content:flex-start; }
+.home-free-marquee .client-set.duplicate { display:flex; }
+.home-free-marquee .client-name { width:var(--slot); flex-shrink:0; }
+.home-free-marquee img { pointer-events:none; -webkit-user-drag:none; }
+
+/* Isolated client audience proposal */
+.service-partners {scroll-margin-top:120px;}
+.partner-groups,.challenge-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-block:36px 64px;}
+.partner-groups article,.challenge-grid article {min-width:0;padding:24px;border:1px solid var(--line);}
+.service-partners h2 {text-align:center;}
+.service-partners h3 {font-size:23px;line-height:1.35;}
+.service-partners p {font-size:18px;line-height:1.7;}
+.challenge-grid ul {padding-inline-start:20px;}
+.challenge-grid a {color:var(--bronze);text-decoration:underline;text-underline-offset:4px;}
+.challenge-grid li {margin-block:12px;}
+@media(max-width:1000px){.partner-groups,.challenge-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:600px){.partner-groups,.challenge-grid{grid-template-columns:1fr;gap:18px;}.service-partners p{font-size:16px;}}
+
+/* Header platform link, isolated client preview. */
+.site-header .mentoring-platform{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 16px;border:1px solid var(--gold);color:var(--bronze);font-size:14px;font-weight:600;white-space:nowrap;text-decoration:none;}
+.site-header .mentoring-platform:hover{background:var(--beige);color:var(--charcoal);}
+.site-header .mentoring-platform:focus-visible{outline:2px solid var(--gold);outline-offset:4px;}
+.site-header .mentoring-platform svg{width:18px;height:18px;}
+@media(max-width:1000px){.site-header .mentoring-platform{order:-1;align-self:stretch;margin-bottom:16px;white-space:normal;font-size:17px;}}

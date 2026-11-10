@@ -1,4 +1,5 @@
 "use client";
+import { useLogoDrag } from "./use-logo-drag";
 import { ArrowIcon } from "@/components/arrow-icon";
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
@@ -126,11 +127,11 @@ export function Header({ locale }: { locale: Locale }) {
         <nav
           aria-label={locale === "ar" ? "التنقل الرئيسي" : "Main navigation"}
         >
-          {["", "about", "approach", "associates", "services", "who-we-work-with", "library", "contact", "legal"].map(p=><Link key={p} href={pathFor(locale,p)} aria-current={current(p)}>{t(pageNames[p],locale)}</Link>)}
+          {["", "about", "approach", "associates", "services", "library", "contact"].map(p=><Link key={p} href={pathFor(locale,p)} aria-current={current(p)}>{t(pageNames[p],locale)}</Link>)}
         </nav>
-        <Link className="button small" href={pathFor(locale, "contact")}>
-          {t(cta, locale)} <span aria-hidden="true"><ArrowIcon /></span>
-        </Link>
+        <a className="mentoring-platform" href="https://www.mentoringbytod.com" target="_blank" rel="noopener noreferrer" aria-label={locale === "ar" ? "منصة الإرشاد — تفتح في علامة تبويب جديدة" : "Mentoring Platform — opens in a new tab"}>
+          {locale === "ar" ? "منصة الإرشاد" : "Mentoring Platform"} <span aria-hidden="true"><ArrowIcon /></span>
+        </a>
       </div>
       <Link
         className="language"
@@ -192,6 +193,7 @@ export function Experience({
   home?: boolean;
 }) {
   const [paused, setPaused] = useState(false);
+  const { ref: dragRef, handlers: dragHandlers } = useLogoDrag(home, paused);
   const items = clients;
   const render = () =>
     items.map((c) => (
@@ -219,13 +221,16 @@ export function Experience({
         </button>
       </div>
       <div
-        className={`marquee ${paused ? "paused" : ""}`}
+        ref={dragRef}
+        {...dragHandlers}
+        className={`marquee ${home ? "home-free-marquee" : ""} ${paused ? "paused" : ""}`}
         tabIndex={0}
         role="region"
         aria-label={locale === "ar" ? "أسماء الجهات" : "Organization names"}
         dir="ltr"
       >
         <div className="marquee-track">
+          {home && <div className="client-set duplicate" aria-hidden="true">{render()}</div>}
           <div className="client-set">{render()}</div>
           <div className="client-set duplicate" aria-hidden="true">
             {render()}

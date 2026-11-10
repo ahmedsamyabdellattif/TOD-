@@ -1,0 +1,80 @@
+/* Preview only: preserve the existing page and diagram styling elsewhere. */
+.preview :global(.systems .infographic-help){display:none;}
+.preview :global(.systems .connections){opacity:.85;}
+.preview :global(.systems .connections .spoke){stroke-dashoffset:0;opacity:.8;}
+@media(max-width:700px){
+ .preview :global(.systems .constellation){position:relative;isolation:isolate;}
+ .preview :global(.systems .constellation)::before{content:"";position:absolute;top:280px;bottom:55px;left:50%;width:1px;background:var(--gold);opacity:.6;z-index:-1;}
+ .preview :global(.systems .diagram-node){position:relative;}
+ .preview :global(.systems .diagram-node)::before{content:"";position:absolute;top:40px;left:50%;height:1px;width:calc(50% + 10px);background:var(--gold);opacity:.6;z-index:-1;}
+ .preview :global(.systems .diagram-node:nth-of-type(odd))::before{left:auto;right:50%;}
+}
+
+/* Optional heading proposal, enabled only by the preview route. */
+.preview .editorial {
+  display:block;
+  width:100%;
+  max-width:1100px;
+  margin-inline:auto;
+}
+.preview :global(.container).editorial {
+  width:calc(100% - var(--page-gutter) - var(--page-gutter));
+}
+.preview .editorial > h2 {
+  display:table;
+  max-width:100%;
+  margin:0 auto 40px;
+  padding:18px 30px;
+  border:1pt solid var(--gold);
+  font-size:clamp(28px,2.6vw,40px);
+  line-height:1.35;
+  text-align:center;
+  font-weight:450;
+  overflow-wrap:break-word;
+}
+.preview .editorial > :global(.prose) {max-width:none;}
+.preview .editorial p,
+.preview .editorial li {
+  font-size:20px;
+  line-height:1.85;
+  overflow-wrap:break-word;
+}
+.preview .editorial p {
+  text-align:justify;
+  text-align-last:start;
+  hyphens:none;
+}
+.preview .editorial :global(.ruled-list) {margin-block:28px;}
+.preview .editorial :global(.ruled-list) li {padding-block:18px;}
+@media(max-width:700px){
+ .preview .editorial > h2{font-size:27px;padding:14px 18px;margin-bottom:28px;}
+ .preview .editorial p,.preview .editorial li{font-size:16px;line-height:1.8;}
+}
+
+/* Restore the approved two-column mobile diagram in the preview only.
+   Static positioning prevents desktop --x/--y offsets affecting grid items. */
+@media (max-width:700px) {
+ .mobileRestored :global(.systems .constellation) {
+   grid-template-columns:repeat(2,minmax(0,1fr));
+ }
+ .mobileRestored :global(.systems .constellation)::before,
+ .mobileRestored :global(.systems .diagram-node)::before {
+   content:none;
+ }
+ .mobileRestored :global(.systems .diagram-node) {
+   position:static;
+   inset:auto;
+   transform:none;
+   min-width:0;
+ }
+ .mobileRestored :global(.systems .node-name),
+ .mobileRestored :global(.systems .node-description) {
+   max-width:100%;
+   overflow-wrap:anywhere;
+ }
+}
+
+.preview .charcoalHero {background:var(--charcoal);color:var(--ivory);}
+.preview .charcoalHero :global(.eyebrow) {color:var(--gold);}
+.preview .charcoalHero h1 {color:var(--ivory);}
+.preview .charcoalHero :global(.lead) {color:#e0d8ce;}

@@ -390,5 +390,209 @@
     ],
     "linkedin": "https://www.linkedin.com/in/habib-albinsaad",
     "photo": "/images/team-preview/habib-albinsaad.jpeg"
+  },
+  {
+    "slug": "andre-ribeiro",
+    "group": "associates",
+    "name": {
+      "en": "André Ribeiro",
+      "ar": "أندريه ريبيرو"
+    },
+    "role": {
+      "en": "Associate | Executive Coach and Leadership Advisor",
+      "ar": "خبير متعاون | كوتش تنفيذي ومستشار قيادي"
+    },
+    "tags": [
+      {
+        "en": "Executive Coaching",
+        "ar": "الكوتشينج التنفيذي"
+      },
+      {
+        "en": "Leadership Transitions",
+        "ar": "الانتقالات القيادية"
+      },
+      {
+        "en": "Strategic Decision-Making",
+        "ar": "صنع القرار الاستراتيجي"
+      }
+    ],
+    "location": {
+      "en": "Riyadh, Saudi Arabia",
+      "ar": "الرياض، المملكة العربية السعودية"
+    },
+    "statement": {
+      "en": "Supports CEOs, senior executives, founders and family business leaders to navigate complex decisions, strengthen leadership effectiveness and manage critical transitions.",
+      "ar": "يدعم الرؤساء التنفيذيين وكبار التنفيذيين والمؤسسين وقادة الأعمال العائلية في التعامل مع القرارات المعقدة وتعزيز فاعلية القيادة وإدارة الانتقالات الحاسمة."
+    },
+    "bio": [
+      {
+        "en": "André Ribeiro is an ICF Master Certified Coach with more than 20 years of executive coaching experience and three decades of experience across business leadership, entrepreneurship and financial markets.",
+        "ar": "أندريه ريبيرو كوتش معتمد بدرجة الماستر من الاتحاد الدولي للكوتشينج (ICF)، يتمتع بخبرة تزيد على 20 عامًا في الكوتشينج التنفيذي وثلاثة عقود من الخبرة في قيادة الأعمال وريادة الأعمال والأسواق المالية."
+      },
+      {
+        "en": "A former Senior Vice President of a Nasdaq-listed group, André has co-founded businesses in travel and e-commerce and served as country manager for international technology companies. He brings a practical commercial perspective to leadership, organizational change and strategic decision-making.",
+        "ar": "شغل أندريه سابقًا منصب نائب رئيس أول في مجموعة مدرجة في ناسداك، وشارك في تأسيس شركات في قطاعي السفر والتجارة الإلكترونية، وعمل مديرًا قطريًا لشركات تقنية دولية. ويقدّم منظورًا تجاريًا عمليًا في القيادة والتغيير المؤسسي وصنع القرار الاستراتيجي."
+      },
+      {
+        "en": "His approach combines strategic and systems thinking, direct challenge and practical business experience. He helps leaders clarify complex situations, strengthen stakeholder relationships, communicate effectively and translate insight into action.",
+        "ar": "يجمع نهجه بين التفكير الاستراتيجي والنظمي، وطرح التحديات بصورة مباشرة، والخبرة العملية في الأعمال. ويساعد القادة على فهم المواقف المعقدة، وتعزيز العلاقات مع أصحاب المصلحة، والتواصل بفاعلية، وتحويل الرؤى إلى خطوات عملية."
+      },
+      {
+        "en": "André’s work includes family business succession, CEO-to-Chairman transitions, complex commercial negotiations and executive coaching within a sovereign wealth fund. He has delivered senior government leadership coaching programs in Saudi Arabia and works internationally across the Middle East, Europe, the Americas, Africa and Asia.",
+        "ar": "يشمل عمل أندريه التعاقب في الأعمال العائلية، والانتقال من منصب الرئيس التنفيذي إلى رئيس مجلس الإدارة، والمفاوضات التجارية المعقدة، والكوتشينج التنفيذي داخل صندوق ثروة سيادي. وقد قدّم برامج كوتشينج لكبار القيادات الحكومية في المملكة العربية السعودية، ويعمل دوليًا في الشرق الأوسط وأوروبا والأمريكتين وأفريقيا وآسيا."
+      },
+      {
+        "en": "Coaching languages: English, Portuguese and Spanish.",
+        "ar": "لغات الكوتشينج: الإنجليزية والبرتغالية والإسبانية."
+      }
+    ],
+    "expertise": [
+      {
+        "en": "Executive coaching",
+        "ar": "الكوتشينج التنفيذي"
+      },
+      {
+        "en": "Strategic decision-making",
+        "ar": "صنع القرار الاستراتيجي"
+      },
+      {
+        "en": "Leadership transitions and succession",
+        "ar": "الانتقالات القيادية والتعاقب"
+      },
+      {
+        "en": "Family business leadership",
+        "ar": "قيادة الأعمال العائلية"
+      },
+      {
+        "en": "Organizational change",
+        "ar": "التغيير المؤسسي"
+      },
+      {
+        "en": "Stakeholder relationships and conflict",
+        "ar": "العلاقات مع أصحاب المصلحة وإدارة النزاعات"
+      }
+    ],
+    "credentials": [
+      {
+        "en": "Master Certified Coach, International Coaching Federation (ICF)",
+        "ar": "كوتش معتمد بدرجة الماستر، الاتحاد الدولي للكوتشينج (ICF)"
+      },
+      {
+        "en": "Master’s degree in Business, University of Coimbra",
+        "ar": "ماجستير في الأعمال، جامعة كويمبرا"
+      },
+      {
+        "en": "Diploma in Financial Derivatives, London School of Economics",
+        "ar": "دبلوم المشتقات المالية، كلية لندن للاقتصاد"
+      }
+    ],
+    "linkedin": "https://www.linkedin.com/in/andreribeiro1",
+    "photo": "/images/team/andre-ribeiro.jpeg"
+  },
+  {
+    "slug": "sandra-wilson",
+    "group": "associates",
+    "name": {
+      "en": "Dr. Sandra Wilson",
+      "ar": "د. ساندرا ويلسون"
+    },
+    "role": {
+      "en": "Associate | Organizational Development Consultant and Leadership Advisor",
+      "ar": "خبيرة متعاونة | مستشارة التطوير المؤسسي والقيادة"
+    },
+    "tags": [
+      {
+        "en": "Organizational Development",
+        "ar": "التطوير المؤسسي"
+      },
+      {
+        "en": "Culture and Transformation",
+        "ar": "الثقافة والتحول"
+      },
+      {
+        "en": "Leadership Advisory",
+        "ar": "الاستشارات القيادية"
+      }
+    ],
+    "location": {
+      "en": "Riyadh, Saudi Arabia",
+      "ar": "الرياض، المملكة العربية السعودية"
+    },
+    "statement": {
+      "en": "Helps leaders understand the relationships and psychological dynamics shaping organizational culture, leadership effectiveness and sustainable change.",
+      "ar": "تساعد القادة على فهم العلاقات والديناميكيات النفسية التي تشكّل الثقافة المؤسسية وفاعلية القيادة والتغيير المستدام."
+    },
+    "bio": [
+      {
+        "en": "Dr. Sandra Wilson brings more than 35 years of experience in organizational development, coaching and mentoring. She has worked with senior executives, leadership teams and organizations across the private, public and nonprofit sectors, combining psychological insight, systemic thinking and commercial understanding.",
+        "ar": "تتمتع د. ساندرا ويلسون بخبرة تزيد على 35 عامًا في التطوير المؤسسي والكوتشينج والإرشاد. وقد عملت مع كبار التنفيذيين وفرق القيادة ومؤسسات في القطاعات الخاص والعام وغير الربحي، جامعةً بين البصيرة النفسية والتفكير النظمي والفهم التجاري."
+      },
+      {
+        "en": "Sandra is the originator of Relational Ecology, a developing conceptual approach exploring how the network of relationships within an organization shapes its culture, leadership and capacity for change. Her work helps leaders examine the assumptions, expectations and relational patterns influencing collaboration, decision-making and transformation.",
+        "ar": "ساندرا هي صاحبة مفهوم «إيكولوجيا العلاقات» (Relational Ecology)، وهو نهج مفاهيمي قيد التطوير يستكشف كيف تشكّل شبكة العلاقات داخل المؤسسة ثقافتها وقيادتها وقدرتها على التغيير. ويساعد عملها القادة على فحص الافتراضات والتوقعات وأنماط العلاقات التي تؤثر في التعاون وصنع القرار والتحول."
+      },
+      {
+        "en": "Alongside consulting, Sandra is a researcher, author, educator and supervisor of experienced practitioners. Her doctoral research explored how the coach’s unconscious mind influences the coaching process.",
+        "ar": "إلى جانب عملها الاستشاري، تعمل ساندرا باحثةً ومؤلفةً ومعلّمةً ومشرفةً على ممارسين ذوي خبرة. وقد تناول بحثها للدكتوراه تأثير العقل اللاواعي للكوتش في عملية الكوتشينج."
+      },
+      {
+        "en": "Sandra contributes remotely through strategic advisory work, writing and professional collaboration, helping leaders and consultancy colleagues examine complex challenges and develop thoughtful, context-sensitive responses.",
+        "ar": "تسهم ساندرا عن بُعد من خلال الاستشارات الاستراتيجية والكتابة والتعاون المهني، وتساعد القادة وزملاءها الاستشاريين على دراسة التحديات المعقدة وتطوير استجابات مدروسة تراعي السياق."
+      }
+    ],
+    "expertise": [
+      {
+        "en": "Organizational culture and transformation",
+        "ar": "الثقافة المؤسسية والتحول"
+      },
+      {
+        "en": "Relational Ecology and organizational relationships",
+        "ar": "إيكولوجيا العلاقات والعلاقات المؤسسية"
+      },
+      {
+        "en": "Leadership and organizational dynamics",
+        "ar": "ديناميكيات القيادة والمؤسسات"
+      },
+      {
+        "en": "Executive coaching and mentoring",
+        "ar": "الكوتشينج التنفيذي والإرشاد"
+      },
+      {
+        "en": "Systemic and psychodynamic perspectives",
+        "ar": "المنظورات النظمية والديناميكية النفسية"
+      },
+      {
+        "en": "Practitioner supervision and development",
+        "ar": "الإشراف على الممارسين وتطويرهم"
+      }
+    ],
+    "credentials": [
+      {
+        "en": "Doctor of Professional Studies in Coaching Psychology",
+        "ar": "دكتوراه الدراسات المهنية في علم نفس الكوتشينج"
+      },
+      {
+        "en": "MA in Abnormal Psychology, University of St Andrews",
+        "ar": "ماجستير علم النفس المرضي، جامعة سانت أندروز"
+      },
+      {
+        "en": "BA in Psychology, Open University",
+        "ar": "بكالوريوس علم النفس، الجامعة المفتوحة"
+      },
+      {
+        "en": "Teaching and Supervising Transactional Analyst, Organizational field (TSTA-O)",
+        "ar": "محللة تفاعلات مؤهلة للتدريس والإشراف في المجال المؤسسي (TSTA-O)"
+      },
+      {
+        "en": "EMCC Master Practitioner",
+        "ar": "ممارسة بدرجة الماستر، المجلس الأوروبي للإرشاد والكوتشينج (EMCC)"
+      },
+      {
+        "en": "ICF Master Certified Coach",
+        "ar": "كوتش معتمدة بدرجة الماستر، الاتحاد الدولي للكوتشينج (ICF)"
+      }
+    ],
+    "linkedin": "https://www.linkedin.com/in/drsandrawilsonsurfacetheunconsciousmind",
+    "photo": "/images/team/sandra-wilson.jpeg"
   }
 ]

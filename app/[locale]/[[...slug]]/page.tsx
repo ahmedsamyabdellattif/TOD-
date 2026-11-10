@@ -1,3 +1,5 @@
+import { ApproachPreview } from "@/components/approach-preview";
+import { AboutTypographyPreview } from "@/components/about-typography-preview";
 import { ServicesExplorer } from "@/components/services-explorer";
 import { ArrowIcon } from "@/components/arrow-icon";
 import team from "@/content/team.json";
@@ -110,6 +112,7 @@ export default async function Page({ params }: Props) {
   if (locale !== "en" && locale !== "ar") notFound();
   const l: Locale = locale;
   const p = slug.join("/");
+  if (p === "who-we-work-with") redirect(pathFor(l, "services") + "#who-we-partner-with");
   if (p === "our-thinking") redirect(pathFor(l, "library"));
   const old: Record<string, string> = {
     "services/organisation-transformation": "systems-transformation",
@@ -122,8 +125,8 @@ export default async function Page({ params }: Props) {
   if (p === "associates" || teamPerson) return <TeamPreview locale={l} person={teamPerson} preview={false} />;
   const pages: Record<string, React.ReactNode> = {
     "": <Home locale={l} />,
-    about: <About locale={l} purposeFirst />,
-    approach: <Approach locale={l} />,
+    about: <AboutTypographyPreview locale={l} />,
+    approach: <ApproachPreview locale={l} centeredHeadings />,
     services: <Services locale={l} />,
     "who-we-work-with": <ExperiencePage locale={l} />,
     associates: <AssociatesPage locale={l} />,

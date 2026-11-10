@@ -1,0 +1,11 @@
+import { audiences, streams, t, type Locale } from "@/lib/content";
+const challenges = [
+ {title:{en:'Complex decisions and competing priorities',ar:'قرارات معقدة وأولويات متنافسة'},body:{en:'Strengthen collective judgment, alignment and executive dialogue.',ar:'تعزيز حُسن التقدير الجماعي والتوافق والحوار التنفيذي.'},codes:['oea-03','oea-07']},
+ {title:{en:'Transitions in leadership and authority',ar:'انتقالات القيادة والسلطة'},body:{en:'Navigate succession, new appointments and changing leadership relationships.',ar:'التعامل مع التعاقب والتعيينات الجديدة وتغير العلاقات القيادية.'},codes:['oea-05']},
+ {title:{en:'Continuous transformation and uncertainty',ar:'التحول المستمر وعدم اليقين'},body:{en:'Develop leadership capacity and organizational adaptability to sustain progress.',ar:'تطوير القدرات القيادية والقدرة المؤسسية على التكيف لاستدامة التقدم.'},codes:['oea-06']},
+ {title:{en:'Fragmented teams and difficult dynamics',ar:'فرق متباعدة وديناميكيات صعبة'},body:{en:'Build trust, constructive challenge and collective accountability.',ar:'بناء الثقة والتحدي البنّاء والمساءلة الجماعية.'},codes:['eld-06']},
+ {title:{en:'Developing future leaders',ar:'تطوير قادة المستقبل'},body:{en:'Build leadership pipelines through development, coaching and professional mentoring pathways.',ar:'بناء مسارات لإعداد القيادات من خلال التطوير والكوتشينج ومسارات الإرشاد المهني.'},codes:['eld-08','eld-01']},
+];
+export function ServicePartners({locale}:{locale:Locale}) {
+ return <section className="section service-partners" id="who-we-partner-with"><div className="container"><h2>{locale==='ar'?'من نعمل معهم':'Who we partner with'}</h2><div className="partner-groups">{audiences.map(a=><article key={a.title.en}><h3>{t(a.title,locale)}</h3><p>{t(a.description,locale)}</p></article>)}</div><h2>{locale==='ar'?'التحديات التي نعمل معكم عليها':'Challenges we work with'}</h2><div className="challenge-grid">{challenges.map(c=><article key={c.title.en}><h3>{t(c.title,locale)}</h3><p>{t(c.body,locale)}</p><ul>{c.codes.map(code=>{const item=streams.flatMap(s=>s.services).find(s=>s.id===code)!;return <li key={code}><a href={'#'+code}>{t(item.title,locale)}</a></li>;})}</ul></article>)}</div></div></section>;
+}
