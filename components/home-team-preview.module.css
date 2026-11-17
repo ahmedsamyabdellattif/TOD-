@@ -1,0 +1,22 @@
+
+.section{background:#2B2B2B;color:#F7F2EA;padding:64px 0 72px;border-top:24px solid #F7F2EA;}
+.heading{text-align:center;color:#C9A56A;margin:0 0 44px;font-size:clamp(28px,3vw,40px);}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:24px;max-width:1600px;margin-inline:auto;}
+.person{text-align:center;text-decoration:none;color:inherit;min-width:0;display:grid;grid-template-rows:auto 3em auto;justify-items:center;align-content:start;row-gap:12px;}
+.portrait{width:min(100%,180px);aspect-ratio:1;border:2px solid #C9A56A;border-radius:50%;overflow:hidden;margin-bottom:8px;}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center top;filter:grayscale(1);transform:scale(var(--portrait-zoom,1));transition:transform .35s ease;}
+.person[data-person="aref-al-mubarak"]{--portrait-zoom:1.22;}
+.person[data-person="eman-saeed"]{--portrait-zoom:1;}
+.person[data-person="eman-saeed"] .portrait img{object-position:center 32%;}
+.person h3{color:#F7F2EA;font-size:18px;line-height:1.5;margin:0;text-align:center;text-wrap:balance;align-self:center;}
+.person p{color:#C9A56A;font-size:15px;line-height:1.6;margin:0;text-align:center;text-align-last:center;text-wrap:balance;max-width:25ch;}
+.person:hover img{transform:scale(calc(var(--portrait-zoom,1) + .025));}.person:focus-visible{outline:2px solid #C9A56A;outline-offset:8px;}
+@media(max-width:1000px){.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 24px;}}
+@media(max-width:600px){.section{padding:44px 0 48px;}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 18px;}.person h3{font-size:17px;}.person p{font-size:15px;}}
+@media(prefers-reduced-motion:reduce){.portrait img{transition:none;}.person:hover img{transform:scale(var(--portrait-zoom,1));}}
+
+.person[data-person="mensur-burhan"]{--portrait-zoom:1.23;}
+.person[data-person="habib-albinsaad"]{--portrait-zoom:1;}
+.person[data-person="habib-albinsaad"] .portrait img{object-position:center 23%;}
+
+.person[data-person="muna-alyusuf"] .portrait img{filter:none;object-fit:contain;}

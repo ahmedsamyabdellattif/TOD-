@@ -26,7 +26,7 @@ function Card({ person, locale: l, preview }: { person: Person; locale: Locale; 
       <h3>{t(person.name, l)}</h3>
       <p className={s.role}>{t(person.role, l)}</p>
       <p className={s.cardStatement}>{t(person.statement, l)}</p>
-      <div className={s.cardFooter}><p className={s.location}><Pin />{t(person.location, l)}</p>
+      <div className={s.cardFooter}>{person.location.en && <p className={s.location}><Pin />{t(person.location, l)}</p>}
       <Link className={s.profileLink} href={`${base(l, preview)}/${person.slug}`}>{copy(l, "View profile", "عرض الملف الشخصي")}<span aria-hidden="true"><ProfileIcon /></span></Link></div>
     </div>
   </TeamCardMotion>;
@@ -55,10 +55,10 @@ export function TeamPreview({ locale: l, person, preview = true, profileDesign }
           <div className={s.designIdentity}>
             <span className="eyebrow">{copy(l,"Our Team","فريقنا")}</span>
             <h1>{t(person.name,l)}</h1><p className={s.profileRole}>{t(person.role,l)}</p>
-            <p className={s.location}><Pin/>{t(person.location,l)}</p>
+            {person.location.en && <p className={s.location}><Pin/>{t(person.location,l)}</p>}
             <div className={s.designActions}>
               <Link href={pathFor(l,'contact')}>{copy(l,'Start a Conversation','ابدأ حوارًا')}<ArrowIcon direction={l === 'ar' ? 'up-left' : 'up-right'}/></Link>
-              <a href={person.linkedin} target="_blank" rel="noopener noreferrer"><LinkedInIcon/>{copy(l,'Connect on LinkedIn','تواصل عبر لينكدإن')}</a>
+              <a href={person.linkedin || undefined} aria-disabled={!person.linkedin} title={!person.linkedin ? copy(l,"LinkedIn link not yet available","رابط لينكدإن غير متاح بعد") : undefined} target="_blank" rel="noopener noreferrer"><LinkedInIcon/>{copy(l,'Connect on LinkedIn','تواصل عبر لينكدإن')}</a>
             </div>
           </div>
           <div className={s.designPortrait}><Portrait person={person} locale={l}/></div>
@@ -71,11 +71,13 @@ export function TeamPreview({ locale: l, person, preview = true, profileDesign }
       </div></section>
       </>}
       <article className={`${s.wrap} ${s.profileGrid}`}>
-        {!design && <aside className={s.profileAside}><Portrait person={person} locale={l}/><p className={s.location}><Pin/>{t(person.location, l)}</p><Link href={pathFor(l, 'contact')} className={s.contact}>{copy(l, "Start a Conversation", "ابدأ حوارًا")}<span aria-hidden="true"><ArrowIcon direction={l === "ar" ? "up-left" : "up-right"} /></span></Link><a className={s.linkedin} href={person.linkedin} target="_blank" rel="noopener noreferrer">{copy(l, 'Connect on LinkedIn', 'تواصل عبر لينكدإن')} <span aria-hidden="true"><LinkedInIcon /></span></a></aside>}
+        {!design && <aside className={s.profileAside}><Portrait person={person} locale={l}/>{person.location.en && <p className={s.location}><Pin/>{t(person.location, l)}</p>}<Link href={pathFor(l, 'contact')} className={s.contact}>{copy(l, "Start a Conversation", "ابدأ حوارًا")}<span aria-hidden="true"><ArrowIcon direction={l === "ar" ? "up-left" : "up-right"} /></span></Link><a className={s.linkedin} href={person.linkedin || undefined} aria-disabled={!person.linkedin} title={!person.linkedin ? copy(l,"LinkedIn link not yet available","رابط لينكدإن غير متاح بعد") : undefined} target="_blank" rel="noopener noreferrer">{copy(l, 'Connect on LinkedIn', 'تواصل عبر لينكدإن')} <span aria-hidden="true"><LinkedInIcon /></span></a></aside>}
         <div className={s.profileContent}>
           <div className={s.profileQuote}><svg className={s.quoteMark} width="200" height="200" viewBox="0 0 100 100" fill="currentColor" aria-hidden="true"><path d="M10 55c0-25 12-39 34-43v13C30 29 25 36 24 47h20v37H10V55Zm48 0c0-25 12-39 34-43v13C78 29 73 36 72 47h20v37H58V55Z"/></svg><p className={s.statement}>{t(person.statement, l)}</p></div>
           <section className={`${s.profileSection} ${s.backgroundSection}`}><h2>{copy(l, "Professional background", "الخبرة المهنية")}</h2><div className={s.profileSectionBody}>{person.bio.map((p,i) => <p key={i}>{t(p,l)}</p>)}</div></section>
           <section className={s.profileSection}><h2>{copy(l, "Areas of expertise", "مجالات الخبرة")}</h2><div className={s.profileSectionBody}><ul className={s.expertise}>{person.expertise.map(v => <li key={v.en}><ExpertiseIcon expertise={v.en}/><span>{t(v,l)}</span></li>)}</ul></div></section>
+          {person.coachingApproach && <section className={s.profileSection}><h2>{copy(l,"Coaching Approach","نهج الكوتشينج")}</h2><div className={s.profileSectionBody}><p>{t(person.coachingApproach,l)}</p></div></section>}
+          {person.recentAssignments && <section className={s.profileSection}><h2>{copy(l,"Recent Coaching Assignments","مهام كوتشينج حديثة")}</h2><div className={s.profileSectionBody}>{person.recentAssignments.map((item,i)=><p key={i}>{t(item,l)}</p>)}</div></section>}
           <section className={s.profileSection}><h2>{copy(l, "Selected credentials", "مؤهلات واعتمادات مختارة")}</h2><div className={s.profileSectionBody}><ul className={s.credentials}>{person.credentials.map(v => <li key={v.en}><svg width="32" height="40" viewBox="0 0 32 40" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round" aria-hidden="true"><circle cx="16" cy="14" r="11"/><circle cx="16" cy="14" r="7"/><path d="m9 23-3 14 10-5 10 5-3-14M12 14l3 3 6-7"/></svg><span>{t(v,l)}</span></li>)}</ul></div></section>
         </div>
       </article>

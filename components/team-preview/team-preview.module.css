@@ -862,3 +862,7 @@
 @media (max-width: 600px) {
   .profileDesign .profileSectionBody .expertise { grid-template-columns: minmax(0, 1fr); }
 }
+
+.portrait img[src$="muna-alyusuf.svg"]{object-fit:contain;filter:none;transform:none;}
+
+.portrait:has(img[src$="muna-alyusuf.svg"]){background:#EAE0D5;}

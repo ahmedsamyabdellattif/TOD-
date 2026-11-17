@@ -594,5 +594,133 @@
     ],
     "linkedin": "https://www.linkedin.com/in/drsandrawilsonsurfacetheunconsciousmind",
     "photo": "/images/team/sandra-wilson.jpeg"
+  },
+  {
+    "slug": "muna-alyusuf",
+    "group": "associates",
+    "name": {
+      "en": "Muna Alyusuf",
+      "ar": "منى اليوسف"
+    },
+    "role": {
+      "en": "Executive Coach",
+      "ar": "كوتش تنفيذية"
+    },
+    "location": {
+      "en": "",
+      "ar": ""
+    },
+    "tags": [
+      {
+        "en": "Executive Coaching",
+        "ar": "الكوتشينج التنفيذي"
+      },
+      {
+        "en": "Leadership Development",
+        "ar": "تطوير القيادة"
+      },
+      {
+        "en": "Team Coaching",
+        "ar": "كوتشينج الفرق"
+      }
+    ],
+    "statement": {
+      "en": "An experienced Executive Coach with a varied international corporate background, Muna helps business leaders across diverse industries develop and transform themselves to reach their professional and personal potential.",
+      "ar": "كوتش تنفيذية ذات خبرة مؤسسية دولية متنوعة، تساعد منى قادة الأعمال في قطاعات متعددة على تطوير أنفسهم وإحداث التحول لتحقيق إمكاناتهم المهنية والشخصية."
+    },
+    "bio": [
+      {
+        "en": "Muna is highly experienced in leadership development consultancy, facilitation and training. She works with individuals and groups to encourage individual and leadership potential and aspirations.",
+        "ar": "تتمتع منى بخبرة واسعة في استشارات تطوير القيادة والتيسير والتدريب، وتعمل مع الأفراد والمجموعات لدعم إمكاناتهم وتطلعاتهم الشخصية والقيادية."
+      },
+      {
+        "en": "Before becoming a certified Executive Coach, Muna pursued an international corporate career in Saudi Arabia, the UAE, the USA and the UK. She held leadership positions in several organizations, culminating in a regional leadership role at CARTUS, where she coached internal and external business executives with international responsibilities.",
+        "ar": "قبل اعتمادها ككوتش تنفيذية، عملت منى في بيئات مؤسسية دولية في السعودية والإمارات والولايات المتحدة والمملكة المتحدة. وشغلت مناصب قيادية في مؤسسات مختلفة وصولًا إلى منصب قيادي إقليمي في CARTUS، حيث قدمت الكوتشينج لقيادات داخل المؤسسة وخارجها ممن يتولون مسؤوليات دولية."
+      },
+      {
+        "en": "Her experience spans industries and organizations including Aramco, SABIC, Maaden, BP, GE, P&G, PepsiCo, Bristol Myers Squibb, Petro Canada, ConocoPhillips, Alcoa, Dow Chemical, Cisco, Vodafone, Boeing, Bombardier, Rolls-Royce, UBS, Citibank and Mastercard.",
+        "ar": "تشمل خبرتها قطاعات ومؤسسات من بينها أرامكو وسابك ومعادن وBP وGE وP&G وPepsiCo وBristol Myers Squibb وPetro Canada وConocoPhillips وAlcoa وDow Chemical وCisco وVodafone وBoeing وBombardier وRolls-Royce وUBS وCitibank وMastercard."
+      },
+      {
+        "en": "She draws on her leadership and business experience in training management, education and health counseling. After CARTUS, Muna worked independently in Saudi Arabia and the UK, establishing her coaching and facilitation business and developing her leadership skills through business development manager and business director roles.",
+        "ar": "تستند منى في عملها إلى خبرتها القيادية والتجارية في إدارة التدريب والتعليم والإرشاد الصحي. وبعد CARTUS، عملت بشكل مستقل في السعودية والمملكة المتحدة، وأسست نشاطها في الكوتشينج والتيسير وطورت مهاراتها القيادية من خلال أدوار في إدارة تطوير الأعمال وإدارة الأعمال."
+      },
+      {
+        "en": "Her MA studies focused on the Sociology of Knowledge. She is a member of the ICF, the ICF UK chapter, and the Society of Intercultural Education, Training and Research (Europe).",
+        "ar": "ركزت دراستها للماجستير على علم اجتماع المعرفة. وهي عضوة في الاتحاد الدولي للكوتشينج وفرعه في المملكة المتحدة، وجمعية التعليم والتدريب والبحث بين الثقافات في أوروبا."
+      }
+    ],
+    "expertise": [
+      {
+        "en": "Executive coaching",
+        "ar": "الكوتشينج التنفيذي"
+      },
+      {
+        "en": "Leadership development consultancy",
+        "ar": "استشارات تطوير القيادة"
+      },
+      {
+        "en": "Executive team coaching",
+        "ar": "كوتشينج الفرق التنفيذية"
+      },
+      {
+        "en": "Facilitation and training",
+        "ar": "التيسير والتدريب"
+      },
+      {
+        "en": "Action learning coaching",
+        "ar": "كوتشينج التعلم بالممارسة"
+      },
+      {
+        "en": "Organization and relationship systems",
+        "ar": "أنظمة المؤسسات والعلاقات"
+      }
+    ],
+    "credentials": [
+      {
+        "en": "MBA, North London University, London",
+        "ar": "ماجستير إدارة الأعمال، جامعة شمال لندن"
+      },
+      {
+        "en": "MA in Sociology, California State University, Sacramento",
+        "ar": "ماجستير علم الاجتماع، جامعة ولاية كاليفورنيا، ساكرامنتو"
+      },
+      {
+        "en": "Organization and Relationship Systems Coach (ORSC)",
+        "ar": "كوتش أنظمة المؤسسات والعلاقات (ORSC)"
+      },
+      {
+        "en": "Qualified Co-Active Coach",
+        "ar": "كوتش مؤهلة في الكوتشينج التفاعلي (Co-Active)"
+      },
+      {
+        "en": "Neo Charismatic Certified Team Coach",
+        "ar": "كوتش فرق معتمدة من Neo Charismatic"
+      },
+      {
+        "en": "ICF Professional Certified Coach (PCC)",
+        "ar": "كوتش محترفة معتمدة من الاتحاد الدولي للكوتشينج (PCC)"
+      }
+    ],
+    "coachingApproach": {
+      "en": "Muna’s approach combines authenticity and intuition with persistence and trust in human experience, meeting clients where they are. She draws on trusted models and structures from the Center for Right Relationships, Co-Active Coach Training Institute and Neo Charismatic Team Coaching to support impactful, specific outcomes.",
+      "ar": "يجمع نهج منى بين الأصالة والحدس والمثابرة والثقة بالخبرة الإنسانية، انطلاقًا من واقع العميل. وتستعين بنماذج وأطر موثوقة من Center for Right Relationships وCo-Active Coach Training Institute وNeo Charismatic Team Coaching لدعم نتائج محددة ومؤثرة."
+    },
+    "recentAssignments": [
+      {
+        "en": "Executive coaching for C-suite leaders in oil and gas, finance, sustainability, education, HR and IT.",
+        "ar": "كوتشينج تنفيذي لقيادات الإدارة العليا في النفط والغاز والتمويل والاستدامة والتعليم والموارد البشرية وتقنية المعلومات."
+      },
+      {
+        "en": "Executive team coaching and action learning project coaching for ministries and government entities in finance, culture, tourism and real estate.",
+        "ar": "كوتشينج للفرق التنفيذية ولمشروعات التعلم بالممارسة في الوزارات والجهات الحكومية في قطاعات التمويل والثقافة والسياحة والعقارات."
+      },
+      {
+        "en": "Coaching for executives leading healthcare projects and initiatives, as well as sports and recreation.",
+        "ar": "كوتشينج لقيادات مشروعات ومبادرات الرعاية الصحية، وكذلك الرياضة والترفيه."
+      }
+    ],
+    "linkedin": "https://www.linkedin.com/in/muna-alyusuf",
+    "photo": "/images/team/muna-alyusuf.svg"
   }
 ]
