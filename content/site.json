@@ -33,18 +33,18 @@
   "images": [
     {
       "id": "home-1",
-      "src": "/uploads/1a264582d63b949a3a999a78.jpg",
+      "src": "/uploads/01-Homepage-Carousel-Main-Executive-Dialogue.png",
       "alt": {
-        "en": "Architecture in Riyadh at sunset",
-        "ar": "عمارة الرياض عند الغروب"
+        "en": "Executive team in dialogue",
+        "ar": "حوار بين أعضاء فريق قيادي"
       }
     },
     {
       "id": "home-2",
-      "src": "/uploads/af4261f42ea736aea6f22ae7.jpg",
+      "src": "/uploads/02-Homepage-Carousel-Second-Woven-Connections.png",
       "alt": {
-        "en": "Organizational life",
-        "ar": "الحياة المؤسسية"
+        "en": "Interwoven natural fibers",
+        "ar": "ألياف طبيعية متشابكة"
       }
     },
     {
@@ -75,10 +75,10 @@
     },
     {
       "page": "approach",
-      "src": "/uploads/37cb813e714c3238edd04f7a.jpg",
+      "src": "/uploads/07-Our-Approach-How-TOD-Works.png",
       "alt": {
-        "en": "Image awaiting supply",
-        "ar": "مساحة لصورة تُضاف لاحقًا"
+        "en": "Interconnected wooden forms joined with golden links",
+        "ar": "أشكال خشبية مترابطة بوصلات ذهبية"
       }
     },
     {
@@ -123,26 +123,26 @@
     },
     {
       "page": "about-detail-3",
-      "src": "/images/riyadh-user-hero.png",
+      "src": "/uploads/05-About-TOD-Building-Capability-Not-Dependency.png",
       "alt": {
-        "en": "Riyadh architecture at sunset",
-        "ar": "عمارة الرياض عند الغروب"
+        "en": "A collaborative workshop to build internal capability",
+        "ar": "ورشة عمل تعاونية لبناء القدرات الداخلية"
       }
     },
     {
       "page": "about-detail-4",
-      "src": "/images/riyadh-user-hero.png",
+      "src": "/uploads/06-About-TOD-Our-Longer-Term-Ambition.png",
       "alt": {
-        "en": "Riyadh architecture at sunset",
-        "ar": "عمارة الرياض عند الغروب"
+        "en": "An olive tree representing enduring growth",
+        "ar": "شجرة زيتون ترمز للنمو المستدام"
       }
     },
     {
       "page": "home-about",
-      "src": "/uploads/8637d39026e22d3526a9c1cf.jpg",
+      "src": "/uploads/03-Homepage-About-TOD-Listening-and-Understanding.png",
       "alt": {
-        "en": "/uploads/d50e8f392040f95749786a6e.jpg",
-        "ar": "مساحة لصورة تُضاف لاحقًا"
+        "en": "Two women listening and sharing perspectives",
+        "ar": "حوار بين سيدتين يجسد الإصغاء والفهم"
       }
     },
     {

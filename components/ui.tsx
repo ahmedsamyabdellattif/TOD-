@@ -193,7 +193,7 @@ export function Experience({
   home?: boolean;
 }) {
   const [paused, setPaused] = useState(false);
-  const { ref: dragRef, handlers: dragHandlers } = useLogoDrag(home, paused);
+  const { ref: dragRef, handlers: dragHandlers } = useLogoDrag(home);
   const items = clients;
   const render = () =>
     items.map((c) => (
@@ -205,7 +205,7 @@ export function Experience({
     <div className="experience-block">
       <div className="row-between">
         <div><span className="eyebrow">{locale === "ar" ? "الخبرات" : "EXPERIENCE"}</span><h2>{locale === "ar" ? "خبرات مختارة" : "Selected Experience"}</h2></div>
-        <button
+        {!home && <button
           className="quiet-button"
           aria-pressed={paused}
           onClick={() => setPaused(!paused)}
@@ -218,7 +218,7 @@ export function Experience({
               ? "إيقاف الحركة"
               : "Pause motion"}{" "}
           {paused ? "▷" : "Ⅱ"}
-        </button>
+        </button>}
       </div>
       <div
         ref={dragRef}

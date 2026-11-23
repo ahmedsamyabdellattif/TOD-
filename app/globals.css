@@ -2227,7 +2227,8 @@ html[lang=ar] .site-header .header-links nav>a{font-size:15px;font-weight:700}
   width: 100%;
   height: 100%;
   max-height: none;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
 }
 .option-two-home .brand-panel > img {
   display: block;

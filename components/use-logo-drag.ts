@@ -2,10 +2,9 @@
 import { useEffect, useRef, type HTMLAttributes } from "react";
 
 /** Native horizontal scrolling with a seamless automatic loop, Home only. */
-export function useLogoDrag(enabled: boolean, paused: boolean) {
+export function useLogoDrag(enabled: boolean) {
   const ref = useRef<HTMLDivElement>(null);
-  const state = useRef({ paused, hovered: false, focused: false, dragging: false, lastX: 0, resumeAt: 0 });
-  useEffect(() => { state.current.paused = paused; }, [paused]);
+  const state = useRef({ dragging: false, lastX: 0, resumeAt: 0 });
   useEffect(() => {
     const el = ref.current;
     if (!enabled || !el) return;
@@ -28,7 +27,7 @@ export function useLogoDrag(enabled: boolean, paused: boolean) {
     const tick = (time: number) => {
       const elapsed = last ? Math.min(time - last, 50) : 0; last = time;
       const s = state.current;
-      if (!s.paused && !s.hovered && !s.focused && !s.dragging && time >= s.resumeAt && !reduced.matches && !document.hidden) {
+      if (!s.dragging && time >= s.resumeAt && !reduced.matches && !document.hidden) {
         fractional += elapsed * 0.035;
         const pixels = Math.floor(fractional);
         if (pixels) { el.scrollLeft += pixels; fractional -= pixels; loop(); }
@@ -41,12 +40,8 @@ export function useLogoDrag(enabled: boolean, paused: boolean) {
   }, [enabled]);
   const release = () => { state.current.dragging = false; state.current.resumeAt = performance.now() + 1800; };
   const handlers: HTMLAttributes<HTMLDivElement> = enabled ? {
-    onMouseEnter: () => { state.current.hovered = true; },
-    onMouseLeave: () => { state.current.hovered = false; },
-    onFocus: e => { state.current.focused = e.currentTarget.matches(":focus-visible"); },
-    onBlur: () => { state.current.focused = false; },
     onPointerDown: e => {
-      state.current.dragging = true; state.current.lastX = e.clientX; state.current.focused = false;
+      state.current.dragging = true; state.current.lastX = e.clientX;
       if (e.pointerType === "mouse") { e.preventDefault(); e.currentTarget.setPointerCapture(e.pointerId); }
     },
     onPointerMove: e => {
@@ -61,7 +56,7 @@ export function useLogoDrag(enabled: boolean, paused: boolean) {
     onDragStart: e => e.preventDefault(),
     onKeyDown: e => {
       if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
-        e.preventDefault(); state.current.focused = true;
+        e.preventDefault(); state.current.resumeAt = performance.now() + 1800;
         e.currentTarget.scrollLeft += (e.key === "ArrowLeft" ? -1 : 1) * e.currentTarget.clientWidth / 2;
       }
     },
