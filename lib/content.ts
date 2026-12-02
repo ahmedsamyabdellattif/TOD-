@@ -206,4 +206,25 @@ export const metadataCopy: Record<string, { title: Text; description: Text }> =
         "حدثنا عن مؤسستك ورتب حوارًا أوليًا مع TOD.",
       ),
     },
+    legal: {
+      title: text("Legal | TOD", "المعلومات القانونية | TOD"),
+      description: text(
+        "Legal information for the TOD website, including our privacy policy and terms of use.",
+        "المعلومات القانونية لموقع TOD، بما في ذلك سياسة الخصوصية وشروط الاستخدام.",
+      ),
+    },
+    privacy: {
+      title: text("Privacy Policy | TOD", "سياسة الخصوصية | TOD"),
+      description: text(
+        "How TOD collects, uses and protects personal information shared through this website.",
+        "كيف تجمع TOD المعلومات الشخصية المشاركة عبر هذا الموقع وتستخدمها وتحميها.",
+      ),
+    },
+    terms: {
+      title: text("Terms of Use | TOD", "شروط الاستخدام | TOD"),
+      description: text(
+        "The terms that apply when you use the TOD website and its content.",
+        "الشروط التي تنطبق عند استخدامك لموقع TOD ومحتواه.",
+      ),
+    },
   };

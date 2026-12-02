@@ -1,6 +1,11 @@
 import type { NextConfig } from "next";
 const config: NextConfig = {
   poweredByHeader: false,
+  images: {
+    formats: ["image/avif", "image/webp"],
+    qualities: [90],
+    minimumCacheTTL: 31536000,
+  },
   async redirects() {
     return [
       "about",

@@ -1,3 +1,4 @@
+import { SmartImage } from "@/components/smart-image";
 import { ArrowIcon } from "@/components/arrow-icon";
 import Link from "next/link";
 import people from "@/content/team.json";
@@ -13,7 +14,7 @@ const base = (l: Locale, preview: boolean) => pathFor(l, preview ? "preview/team
 
 function Portrait({ person, locale }: { person: Person; locale: Locale }) {
   return <div className={`${s.portrait} ${person.slug === "aref-al-mubarak" ? s.arefPortrait : person.slug === "mensur-burhan" ? s.mensurPortrait : ""}`}>
-    {person.photo ? <img src={person.photo} alt={t(person.name, locale)} width="600" height="750" /> : <>
+    {person.photo ? <SmartImage src={person.photo} alt={t(person.name, locale)} width="600" height="750" sizes="(max-width: 900px) 100vw, 50vw" loading="eager" /> : <>
       <span className={s.monogram} aria-hidden="true">{person.name.en.replace('Dr. ', '').split(' ').map(v => v[0]).slice(0, 2).join('')}</span>
       <span className={s.portraitNote}>{copy(locale, "Portrait to follow", "الصورة الشخصية قريبًا")}</span>
     </>}

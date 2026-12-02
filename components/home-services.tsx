@@ -1,5 +1,6 @@
 "use client";
 
+import { SmartImage } from "@/components/smart-image";
 import { useEffect, useRef, type CSSProperties } from "react";
 import Link from "next/link";
 import { ArrowIcon } from "./arrow-icon";
@@ -38,7 +39,7 @@ export function HomeServices({ locale }: { locale: Locale }) {
         {streams.map((stream, index) => {
           const image = site.pageImages.find(item => item.page === `home-service-${index + 1}`);
           return <article key={stream.id} className={s.card} style={{ "--delay": `${index * 130}ms` } as CSSProperties}>
-            <div className={s.image}>{image?.src && <img src={image.src} alt="" width="1200" height="442" loading="lazy" />}</div>
+            <div className={s.image}>{image?.src && <SmartImage src={image.src} alt="" width="1200" height="442" />}</div>
             <div className={s.body}>
               <span className={s.number}>0{index + 1}</span>
               <h3>{t(stream.name, locale)}</h3>

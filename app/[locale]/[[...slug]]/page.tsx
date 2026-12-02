@@ -1,3 +1,4 @@
+import { SmartImage } from "@/components/smart-image";
 import { ApproachPreview } from "@/components/approach-preview";
 import { AboutTypographyPreview } from "@/components/about-typography-preview";
 import { ServicesExplorer } from "@/components/services-explorer";
@@ -92,18 +93,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       locale: l === "ar" ? "ar_SA" : "en_US",
       images: [
         {
-          url: "/social-preview.png?v=4-small",
-          width: 240,
-          height: 240,
+          url: "/social-preview.png?variant=logo",
+          width: 1200,
+          height: 630,
           alt: "TOD — Human Systems",
         },
       ],
     },
     twitter: {
-      card: "summary",
+      card: "summary_large_image",
       title,
       description,
-      images: ["/social-preview.png?v=4-small"],
+      images: ["/social-preview.png?variant=logo"],
     },
   };
 }
@@ -196,12 +197,13 @@ export default async function Page({ params }: Props) {
               )}
             </div>
             {article.image && (
-              <img
+              <SmartImage
                 className="article-image"
                 src={article.image}
                 alt={t(article.imageAlt, l)}
                 width="1600"
                 height="1000"
+                loading="eager"
               />
             )}
             <div className="prose">
@@ -237,11 +239,13 @@ export default async function Page({ params }: Props) {
         <section className="section">
           <div className="container profile-layout">
             {person.photo && (
-              <img
+              <SmartImage
                 src={person.photo}
                 alt={t(person.name, l)}
                 width="600"
                 height="750"
+                sizes="(max-width: 900px) 100vw, 50vw"
+                loading="eager"
               />
             )}
             <div>

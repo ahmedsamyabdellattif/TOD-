@@ -7,8 +7,10 @@ import "../arabic-type.css";
 import "../review-fixes.css";
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import Image from "next/image";
 import { Header, Social } from "@/components/ui";
-import { site, t, pageNames, pathFor } from "@/lib/content";
+import { site, t, pageNames, pathFor, metadataCopy } from "@/lib/content";
+const siteUrl = process.env.SITE_URL || "https://www.todarabia.com";
 export default async function Layout({
   children,
   params,
@@ -21,6 +23,30 @@ export default async function Layout({
   return (
     <html lang={locale} dir={locale === "ar" ? "rtl" : "ltr"}>
       <body className="design-two">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "ProfessionalService",
+              name: site.legalName,
+              alternateName: site.brand,
+              url: siteUrl + pathFor(locale),
+              logo: siteUrl + site.brandAssets.darkLogo,
+              image: siteUrl + "/social-preview.png?variant=logo",
+              description: t(metadataCopy[""].description, locale),
+              email: site.email,
+              telephone: site.phone,
+              address: {
+                "@type": "PostalAddress",
+                addressLocality: locale === "ar" ? "الرياض" : "Riyadh",
+                addressCountry: "SA",
+              },
+              areaServed: "SA",
+              sameAs: site.social.map((s: { url: string }) => s.url),
+            }).replace(/</g, "\\u003c"),
+          }}
+        />
         <a className="skip" href="#main">
           {locale === "ar" ? "انتقل إلى المحتوى" : "Skip to content"}
         </a>
@@ -29,11 +55,12 @@ export default async function Layout({
         <footer className="site-footer">
           <div className="footer-top">
             <div className="footer-brand"><Link className="footer-logo" href={pathFor(locale)}>
-              <img
+              <Image
                 src={site.brandAssets.lightLogo}
                 alt="TOD — Total Organization Development"
-                width="174"
-                height="120"
+                width={174}
+                height={120}
+                sizes="210px"
               />
             </Link>
             <p>

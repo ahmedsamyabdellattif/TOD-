@@ -1,8 +1,10 @@
 "use client";
+import { SmartImage } from "@/components/smart-image";
 import { useLogoDrag } from "./use-logo-drag";
 import { ArrowIcon } from "@/components/arrow-icon";
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   site,
@@ -102,11 +104,13 @@ export function Header({ locale }: { locale: Locale }) {
         aria-label={locale === "ar" ? "TOD — الرئيسية" : "TOD — Home"}
         className="logo"
       >
-        <img
+        <Image
           src={site.brandAssets.darkLogo}
           alt="TOD — Total Organization Development"
-          width="174"
-          height="120"
+          width={174}
+          height={120}
+          sizes="174px"
+          loading="eager"
         />
       </Link>
       <button
@@ -183,7 +187,7 @@ export function ImageGallery({locale}:{locale:Locale}) {
  const [selected,setSelected]=useState(0);const [hovering,setHovering]=useState(false);const [focused,setFocused]=useState(false);const [reduced,setReduced]=useState(false);
  useEffect(()=>{const mq=matchMedia('(prefers-reduced-motion: reduce)');const sync=()=>setReduced(mq.matches);sync();mq.addEventListener('change',sync);return()=>mq.removeEventListener('change',sync)},[]);
  useEffect(()=>{if(hovering||focused||reduced)return;const timer=setInterval(()=>{if(document.visibilityState==='visible')setSelected(n=>(n+1)%site.images.length)},7000);return()=>clearInterval(timer)},[hovering,focused,reduced]);
- return <section className="city-hero" onMouseEnter={()=>setHovering(true)} onMouseLeave={()=>setHovering(false)} onFocusCapture={()=>setFocused(true)} onBlurCapture={e=>{if(!e.currentTarget.contains(e.relatedTarget))setFocused(false)}}><div className="city-slides" aria-live="off">{site.images.map((slide,i)=><div key={slide.id} className={`city-image ${selected===i?'is-active':''}`} aria-hidden={selected!==i} role="img" aria-label={t(slide.alt,locale)} style={slide.src?{backgroundImage:`url("${slide.src}")`}:undefined}>{!slide.src&&<div className="city-placeholder"><span>{locale==='ar'?'مساحة للصورة':'Image space'} {i+1}</span><p>{t(slide.alt,locale)}</p></div>}</div>)}</div><div className="city-copy"><span className="eyebrow">TOD ARABIA · HUMAN SYSTEMS</span><h1>{locale==='en'?<>{site.hero.en.replace(/human systems[.]?$/i,'')}<span className="hero-accent">human systems</span></>:<>{site.hero.ar.split('أنظمة إنسانية')[0]}<span className="hero-accent">أنظمة إنسانية</span></>}</h1><span className="gold-rule"/><p>{t(site.statement,locale)}</p><div className="actions"><Link className="button" href={pathFor(locale,'contact')}>{t(cta,locale)} <span aria-hidden="true"><ArrowIcon /></span></Link><Link className="outline-link" href={pathFor(locale,'services')}>{locale==='ar'?'استكشف خدماتنا':'Explore Our Services'} <ArrowIcon /></Link></div></div><div className="city-gallery-controls" role="group" aria-label={locale==='ar'?'صور الرئيسية':'Home images'}>{site.images.map((x,i)=><button className="slide-dot" key={x.id} aria-pressed={selected===i} aria-label={`${locale==='ar'?'الصورة':'Image'} ${i+1}`} onClick={()=>setSelected(i)}><span aria-hidden="true"/></button>)}</div></section>
+ return <section className="city-hero" onMouseEnter={()=>setHovering(true)} onMouseLeave={()=>setHovering(false)} onFocusCapture={()=>setFocused(true)} onBlurCapture={e=>{if(!e.currentTarget.contains(e.relatedTarget))setFocused(false)}}><div className="city-slides" aria-live="off">{site.images.map((slide,i)=><div key={slide.id} className={`city-image ${selected===i?'is-active':''}`} aria-hidden={selected!==i} role="img" aria-label={t(slide.alt,locale)}>{slide.src&&<Image src={slide.src} alt="" width={1920} height={830} sizes="100vw" fetchPriority={i===0?"high":"low"} loading={i===0?"eager":"lazy"} />}{!slide.src&&<div className="city-placeholder"><span>{locale==='ar'?'مساحة للصورة':'Image space'} {i+1}</span><p>{t(slide.alt,locale)}</p></div>}</div>)}</div><div className="city-copy"><span className="eyebrow">TOD ARABIA · HUMAN SYSTEMS</span><h1>{locale==='en'?<>{site.hero.en.replace(/human systems[.]?$/i,'')}<span className="hero-accent">human systems</span></>:<>{site.hero.ar.split('أنظمة إنسانية')[0]}<span className="hero-accent">أنظمة إنسانية</span></>}</h1><span className="gold-rule"/><p>{t(site.statement,locale)}</p><div className="actions"><Link className="button" href={pathFor(locale,'contact')}>{t(cta,locale)} <span aria-hidden="true"><ArrowIcon /></span></Link><Link className="outline-link" href={pathFor(locale,'services')}>{locale==='ar'?'استكشف خدماتنا':'Explore Our Services'} <ArrowIcon /></Link></div></div><div className="city-gallery-controls" role="group" aria-label={locale==='ar'?'صور الرئيسية':'Home images'}>{site.images.map((x,i)=><button className="slide-dot" key={x.id} aria-pressed={selected===i} aria-label={`${locale==='ar'?'الصورة':'Image'} ${i+1}`} onClick={()=>setSelected(i)}><span aria-hidden="true"/></button>)}</div></section>
 }
 export function Experience({
   locale,
@@ -198,7 +202,7 @@ export function Experience({
   const render = () =>
     items.map((c) => (
       <span key={c.order} className="client-name">
-        <span className="client-logo-space">{c.logoApproved && c.logo ? <img src={c.logo} alt="" /> : <span className="client-logo-placeholder"><span aria-hidden="true">{String(c.order).padStart(2, "0")}</span><small>{locale === "ar" ? "مساحة شعار الشركة" : "Client logo placeholder"}</small></span>}</span><span className="client-caption">{c.name}</span>
+        <span className="client-logo-space">{c.logoApproved && c.logo ? <img src={c.logo} alt="" loading="lazy" decoding="async" /> : <span className="client-logo-placeholder"><span aria-hidden="true">{String(c.order).padStart(2, "0")}</span><small>{locale === "ar" ? "مساحة شعار الشركة" : "Client logo placeholder"}</small></span>}</span><span className="client-caption">{c.name}</span>
       </span>
     ));
   return (
@@ -412,12 +416,12 @@ export function ArticleCard({
       href={pathFor(locale, "library/" + a.slug)}
     >
       {a.image && (
-        <img
+        <SmartImage
           src={a.image}
           alt={t(a.imageAlt, locale)}
           width="800"
           height="500"
-          loading="lazy"
+          sizes="(max-width: 900px) 100vw, 50vw"
         />
       )}
       <div>
