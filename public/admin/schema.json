@@ -159,6 +159,12 @@
                       "widget": "text"
                     }
                   ]
+                },
+                {
+                  "name": "mobilePosition",
+                  "label": "Mobile position (optional, e.g. 90% bottom)",
+                  "widget": "string",
+                  "required": false
                 }
               ]
             },

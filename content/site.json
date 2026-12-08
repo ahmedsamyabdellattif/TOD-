@@ -49,19 +49,21 @@
     },
     {
       "id": "home-3",
-      "src": "/uploads/1b33b5f93acf39b2ecb5862f.jpg",
+      "src": "/uploads/03-Homepage-Carousel-Third-Compass-Direction.png",
       "alt": {
-        "en": "Leadership in context",
-        "ar": "القيادة في سياقها"
-      }
+        "en": "Antique compass and fountain pen on textured paper",
+        "ar": "بوصلة عتيقة وقلم حبر على ورق"
+      },
+      "mobilePosition": "90% bottom"
     },
     {
       "id": "home-4",
-      "src": "/uploads/169ba9742ccd255249d81789.jpg",
+      "src": "/uploads/04-Homepage-Carousel-Fourth-Majlis-Meeting.png",
       "alt": {
-        "en": "People and collaboration",
-        "ar": "الأفراد والتعاون"
-      }
+        "en": "Arabic coffee pot on a boardroom table during a leadership meeting",
+        "ar": "دلة قهوة عربية على طاولة اجتماع قيادي"
+      },
+      "mobilePosition": "100% bottom"
     }
   ],
   "pageImages": [
